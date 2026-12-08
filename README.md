@@ -1,51 +1,98 @@
-# 👋 Salut, moi c'est Wesley ! / Hi, I'm Wesley!
+<p align="center">
+  <img src="./header.svg" width="100%" alt="Wesley Abdoul, développeur Full Stack TypeScript">
+</p>
 
-## 💻 Développeur Front-End & Créatif / Front-End Developer & Creative Coder
+<p align="center">
+  <img src="./stack.svg" width="100%" alt="Stack : TypeScript, React, NestJS, Prisma, MySQL, Docker, AWS, Vite, Tailwind, Zustand, TanStack Query, Next.js, React Native, GSAP, Git, YouTrack">
+</p>
 
-Bienvenue sur mon GitHub !\
-Je suis un développeur en reconversion, qui a choisi de faire un **restart professionnel** pour suivre une véritable passion : l'univers du **web**, du **design interactif** et des **expériences utilisateur originales**. J’ai une forte sensibilité artistique et j’adore explorer des idées créatives à travers le design et le code. Formé chez OpenClassrooms en développement web, je continue de progresser chaque jour pour affiner mes compétences et concrétiser mes projets.
+Après 9 ans à la SNCF, j'ai fait le choix d'un vrai virage : j'ai enchaîné les formations pour faire du développement mon métier, jusqu'à **ALT Incubateur Tech**, où j'ai été formé au métier de **Concepteur Développeur d'Applications** (niveau Bac+3).
 
-Welcome to my GitHub!\
-I'm a career-switcher who decided to make a **professional restart** to pursue a true passion: the world of **web**, **interactive design**, and **unique user experiences**. With a strong artistic sensibility, I love exploring creative ideas through design and code. I completed a web development program at OpenClassrooms and continue learning every day to grow and bring my ideas to life.
+Aujourd'hui je construis des applications complètes, du schéma de base de données jusqu'à l'interface. J'ai besoin de comprendre avant d'agir, alors je pose beaucoup de questions, et je considère qu'une appli n'est pas finie tant qu'elle n'est pas accessible, sécurisée et agréable à utiliser.
 
----
-
-## 🌟 Ce que je fais / What I do
-
-- 🔧 Développement Front-End (React, Next.js, Vite) / Front-End Development
-- 🎨 UI/UX Design & Creative Coding (GSAP, Three.js, WebGL – learning in progress)
-- 🤖 Projets IA (traduction en temps réel, interactions intelligentes) / AI Projects (real-time translation, smart interactions)
-- 🖥️ Création de portfolios et expériences interactives / Portfolios & Interactive Experiences
+📍 Île-de-France · Ouvert aux opportunités en CDI (remote ou hybride)
 
 ---
 
-## 🎮 Passions / Passions
+## 🚀 Projets phares
 
-- Jeux vidéo & culture geek (fantasy, manga, jeux rétro) / Video games & geek culture (fantasy, manga, retro games)
-- CrossFit et musculation 💪 / CrossFit & fitness
-- Création de contenus sur YouTube & TikTok (montage, storytelling, voix IA) / Content creation (editing, storytelling, AI voice)
+### 🧠 [Constemps](https://github.com/Wesley971/Constemps)
+Application de révision par répétition espacée, avec une IA qui évalue les réponses libres et donne un retour pédagogique.
+- Algorithme **FSRS** (ts-fsrs) pour planifier les révisions
+- IA **Gemini** centralisée : évaluation des réponses, génération de cartes, messages du tableau de bord
+- Auth JWT en cookie httpOnly, rate limiting, Helmet, audit d'accessibilité (WCAG, ARIA, navigation clavier)
+- Testée par de vrais utilisateurs, retours intégrés version après version (V0, V1, V2 en cours)
+
+`NestJS` `Prisma` `MySQL` `React` `Vite` `TypeScript` `Tailwind v4`
+
+### 🔐 [Lockr](https://github.com/Wesley971/Lockr)
+Projet d'équipe (3 développeurs) : gestion et partage sécurisé de documents.
+- Authentification avec refresh token et intercepteur Axios qui évite les rafraîchissements en double
+- Module de journal d'activité paginé et filtrable côté API
+- Déploiement Docker sur **AWS** (EC2 + RDS)
+- Organisation en tickets YouTrack (Epic, Story, Task), branches par ticket, revues de code
+
+`NestJS` `Prisma` `MariaDB` `React` `Zustand` `TanStack Query` `Docker` `AWS`
+
+### ⚔️ [Ordre déchu](https://github.com/Wesley971/ordre-dechu)
+Mon RPG personnel en TypeScript, avec un univers et un lore que j'écris en parallèle (voir les projets privés plus bas).
+
+### Autres projets
+- 🍼 [My Bibs](https://github.com/Wesley971/My_Bibs) : appli mobile React Native / Expo de suivi des biberons (animations Reanimated, statistiques, export CSV)
+- ✨ [Portfolio-Gold](https://github.com/Wesley971/Portfolio-Gold) : mon portfolio en React / Vite avec GSAP et Lenis
+- 🧼 [Cosmiclean](https://github.com/Wesley971/Cosmiclean) : site vitrine migré vers Next.js
 
 ---
 
-## 🚀 Projets en cours / Ongoing Projects
+## 🔒 Projets privés
 
-- 🎮 **Mini RPG JavaScript** avec gestion de combats et système d’ennemis. Jouable directement dans le navigateur !\
-  👉 [Essayez la démo ici / Try the demo here](https://wesley971.github.io/Mini-RPG/) *(version alpha)*
+Certains de mes dépôts ne sont pas visibles. Voici ce qu'ils contiennent, et pourquoi je les garde privés.
 
-- 🌐 **Serveur Node.js / Express** : back-end pour gérer les combats, données de jeu et interactions utilisateur / back-end for managing game data and user interactions
+### 🎬 Hokkori
+Mon logiciel de montage vidéo, pensé pour ma chaîne YouTube. Il intègre un aiguillage qui choisit le bon modèle d'IA selon la tâche.
+> **Pourquoi privé ?** C'est un chantier en cours que j'utilise pour mes propres vidéos. Je l'ouvrirai quand il sera assez stable pour être montré.
 
-- 🧩 **Portfolio interactif** avec effets GSAP/WebGL pour une navigation immersive / Interactive portfolio with GSAP/WebGL effects (coming soon)
+### 💎 Kel'Empreinte
+Site vitrine d'une marque de bijoux faits main, déployé sur Netlify, avec des animations GSAP, accompagné d'un suivi de comptabilité et d'un catalogue des pièces.
+> **Pourquoi privé ?** C'est le projet d'une vraie activité : le code et les contenus appartiennent à la créatrice, pas à mon portfolio.
+
+### 📜 Lore d'Ordre déchu
+La bible de l'univers de mon RPG : son histoire, ses personnages, son monde. Elle servira aussi de base à un futur roman de fantasy.
+> **Pourquoi privé ?** C'est de l'écriture en cours, que je garde pour moi avant de la publier.
 
 ---
 
-## 🔗 Retrouve-moi aussi ici / Find me here too
+## 🛠️ Stack
 
-- [LinkedIn](https://www.linkedin.com/in/tonprofil)
-- [Mon portfolio / My portfolio](https://portfolio-wesley971s-projects.vercel.app/)
+| Domaine | Outils |
+|---|---|
+| Front-end | React, TypeScript, Vite, Next.js, Tailwind v4, DaisyUI, shadcn/ui, Zustand, TanStack Query, GSAP |
+| Back-end | NestJS, Prisma, MySQL / MariaDB, JWT, bcrypt |
+| Mobile | React Native, Expo |
+| DevOps | Docker, docker-compose, AWS (EC2, RDS), Git, GitHub, GitLab |
+| Méthode | Agile / Scrum, YouTrack, Conventional Commits, revue de code avant chaque commit, Claude Code |
 
 ---
 
-> “Si seulement nos yeux voyaient des âmes au lieu des corps, combien notre idée de la beauté serait différente.” – Frida Kahlo  
-> "If only our eyes saw souls instead of bodies, how very different our ideals of beauty would be." – Frida Kahlo
+## 🎮 À côté du code
 
-Merci d’être passé par ici 🙏 / Thanks for stopping by 🙏
+Jeux vidéo et culture geek (fantasy, manga, rétro), CrossFit, et ma chaîne YouTube **[PétaleNoir](https://www.youtube.com/@Rosenoiresombre)**, où j'analyse jeux vidéo, mangas, films et livres sous un angle psychologique et émotionnel. Je l'écris, l'enregistre et la monte moi-même, et Hokkori est né de là.
+
+---
+
+## 🇬🇧 In English
+
+Full Stack TypeScript developer (React, NestJS, Prisma, Docker) based near Paris. After 9 years at SNCF (French national railways), I went through a series of trainings to become a developer, up to ALT Incubateur Tech, where I was trained as an Application Designer & Developer (Bachelor level). I build complete apps, from the database schema to the interface, with a focus on accessibility, security and user experience. Open to full-time roles, remote or hybrid.
+
+---
+
+## 🔗 Me retrouver
+
+- [LinkedIn](https://www.linkedin.com/in/wesley-abdoul-ab2b36313)
+- [Portfolio](https://wesley971.github.io/Portfolio-Gold/)
+
+---
+
+> « Si seulement nos yeux voyaient des âmes au lieu des corps, combien notre idée de la beauté serait différente. » Frida Kahlo
+
+Merci d'être passé par ici 🙏
