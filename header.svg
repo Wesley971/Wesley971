@@ -9,9 +9,9 @@
 <radialGradient id="fl"><stop offset="0" stop-color="#e9879f"/><stop offset=".45" stop-color="#f6c6d3"/><stop offset="1" stop-color="#fdeef2"/></radialGradient>
 <filter id="b1" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.4"/></filter>
 <filter id="b2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation=".7"/></filter>
-<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="12" result="b"/><feFlood flood-color="#eeb3c3" flood-opacity=".22"/><feComposite in2="b" operator="in" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="1200" height="320"><feGaussianBlur in="SourceAlpha" stdDeviation="12" result="b"/><feFlood flood-color="#eeb3c3" flood-opacity=".22"/><feComposite in2="b" operator="in" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .5 0"/></filter>
-<linearGradient id="wg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff"/><stop offset=".91" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="wg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff"/><stop offset=".95" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 <mask id="reveal" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="320"><rect class="wipe" x="-1324" y="0" width="1400" height="320" fill="url(#wg)"/></mask>
 <clipPath id="frame"><rect width="1200" height="320" rx="16"/></clipPath>
 </defs>
@@ -26,10 +26,10 @@
 .halo{animation:halo 7s ease-in-out infinite alternate}
 @keyframes halo{from{opacity:.55}to{opacity:1}}
 .wipe{animation:wipe 2.2s cubic-bezier(.55,.1,.35,1) .3s forwards}
-@keyframes wipe{to{transform:translateX(730px)}}
+@keyframes wipe{to{transform:translateX(800px)}}
 .role{fill:#f3ede1;opacity:0;animation:role 9s ease-in-out infinite both}
 @keyframes role{0%{opacity:0;transform:translateY(8px)}6%,28%{opacity:1;transform:none}34%,100%{opacity:0;transform:translateY(-8px)}}
-@media (prefers-reduced-motion: reduce){.fall,.flutter,.branch,.halo,.role{animation:none}.wipe{animation:none;transform:translateX(730px)}.role{opacity:0}.role:first-of-type{opacity:1}}
+@media (prefers-reduced-motion: reduce){.fall,.flutter,.branch,.halo,.role{animation:none}.wipe{animation:none;transform:translateX(800px)}.role{opacity:0}.role:first-of-type{opacity:1}}
 </style>
 <g clip-path="url(#frame)">
 <rect width="1200" height="320" fill="url(#bg)"/>
