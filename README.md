@@ -16,7 +16,7 @@ Aujourd'hui je construis des applications complètes, du schéma de base de donn
 
 ## <img src="./crest5-moon.svg" width="34" align="center" alt=""> Projets phares
 
-### <img src="./crest5-sakura-sm.svg" width="26" align="center" alt=""> [Constemps](https://github.com/Wesley971/Constemps)
+### <img src="./crest5-sakura-sm.svg" width="26" align="center" alt=""> Constemps
 Application de révision par répétition espacée, avec une IA qui évalue les réponses libres et donne un retour pédagogique.
 - Algorithme **FSRS** (ts-fsrs) pour planifier les révisions
 - IA **Gemini** centralisée : évaluation des réponses, génération de cartes, messages du tableau de bord
@@ -25,7 +25,9 @@ Application de révision par répétition espacée, avec une IA qui évalue les 
 
 `NestJS` `Prisma` `MySQL` `React` `Vite` `TypeScript` `Tailwind v4`
 
-### <img src="./crest5-sakura-sm.svg" width="26" align="center" alt=""> [Lockr](https://github.com/Wesley971/Lockr)
+[Voir le dépôt →](https://github.com/Wesley971/Constemps)
+
+### <img src="./crest5-sakura-sm.svg" width="26" align="center" alt=""> Lockr
 Projet d'équipe (3 développeurs) : gestion et partage sécurisé de documents.
 - Authentification avec refresh token et intercepteur Axios qui évite les rafraîchissements en double
 - Module de journal d'activité paginé et filtrable côté API
@@ -34,8 +36,12 @@ Projet d'équipe (3 développeurs) : gestion et partage sécurisé de documents.
 
 `NestJS` `Prisma` `MariaDB` `React` `Zustand` `TanStack Query` `Docker` `AWS`
 
-### <img src="./crest5-sakura-sm.svg" width="26" align="center" alt=""> [Ordre déchu](https://github.com/Wesley971/ordre-dechu)
+[Voir le dépôt →](https://github.com/Wesley971/Lockr)
+
+### <img src="./crest5-sakura-sm.svg" width="26" align="center" alt=""> Ordre déchu
 Mon RPG personnel en TypeScript, avec un univers et un lore que j'écris en parallèle (voir les projets privés plus bas).
+
+[Voir le dépôt →](https://github.com/Wesley971/ordre-dechu)
 
 ### Autres projets
 - [My Bibs](https://github.com/Wesley971/My_Bibs) : appli mobile React Native / Expo de suivi des biberons (animations Reanimated, statistiques, export CSV)
