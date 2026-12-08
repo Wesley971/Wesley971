@@ -14,9 +14,9 @@ Aujourd'hui je construis des applications complètes, du schéma de base de donn
 
 ---
 
-## <img src="./icon-moon.svg" width="28" align="center" alt=""> Projets phares
+## <img src="./icon-moon.svg" width="34" align="center" alt=""> Projets phares
 
-### <img src="./icon-sakura.svg" width="20" align="center" alt=""> [Constemps](https://github.com/Wesley971/Constemps)
+### <img src="./icon-sakura.svg" width="26" align="center" alt=""> [Constemps](https://github.com/Wesley971/Constemps)
 Application de révision par répétition espacée, avec une IA qui évalue les réponses libres et donne un retour pédagogique.
 - Algorithme **FSRS** (ts-fsrs) pour planifier les révisions
 - IA **Gemini** centralisée : évaluation des réponses, génération de cartes, messages du tableau de bord
@@ -25,7 +25,7 @@ Application de révision par répétition espacée, avec une IA qui évalue les 
 
 `NestJS` `Prisma` `MySQL` `React` `Vite` `TypeScript` `Tailwind v4`
 
-### <img src="./icon-sakura.svg" width="20" align="center" alt=""> [Lockr](https://github.com/Wesley971/Lockr)
+### <img src="./icon-sakura.svg" width="26" align="center" alt=""> [Lockr](https://github.com/Wesley971/Lockr)
 Projet d'équipe (3 développeurs) : gestion et partage sécurisé de documents.
 - Authentification avec refresh token et intercepteur Axios qui évite les rafraîchissements en double
 - Module de journal d'activité paginé et filtrable côté API
@@ -34,7 +34,7 @@ Projet d'équipe (3 développeurs) : gestion et partage sécurisé de documents.
 
 `NestJS` `Prisma` `MariaDB` `React` `Zustand` `TanStack Query` `Docker` `AWS`
 
-### <img src="./icon-sakura.svg" width="20" align="center" alt=""> [Ordre déchu](https://github.com/Wesley971/ordre-dechu)
+### <img src="./icon-sakura.svg" width="26" align="center" alt=""> [Ordre déchu](https://github.com/Wesley971/ordre-dechu)
 Mon RPG personnel en TypeScript, avec un univers et un lore que j'écris en parallèle (voir les projets privés plus bas).
 
 ### Autres projets
@@ -44,25 +44,25 @@ Mon RPG personnel en TypeScript, avec un univers et un lore que j'écris en para
 
 ---
 
-## <img src="./icon-bud.svg" width="28" align="center" alt=""> Projets privés
+## <img src="./icon-bud.svg" width="34" align="center" alt=""> Projets privés
 
 Certains de mes dépôts ne sont pas visibles. Voici ce qu'ils contiennent, et pourquoi je les garde privés.
 
-### <img src="./icon-sakura.svg" width="20" align="center" alt=""> Hokkori
+### <img src="./icon-sakura.svg" width="26" align="center" alt=""> Hokkori
 Mon logiciel de montage vidéo, pensé pour ma chaîne YouTube. Il intègre un aiguillage qui choisit le bon modèle d'IA selon la tâche.
 > **Pourquoi privé ?** C'est un chantier en cours que j'utilise pour mes propres vidéos. Je l'ouvrirai quand il sera assez stable pour être montré.
 
-### <img src="./icon-sakura.svg" width="20" align="center" alt=""> Kel'Empreinte
+### <img src="./icon-sakura.svg" width="26" align="center" alt=""> Kel'Empreinte
 Site vitrine d'une marque de bijoux faits main, déployé sur Netlify, avec des animations GSAP, accompagné d'un suivi de comptabilité et d'un catalogue des pièces.
 > **Pourquoi privé ?** C'est le projet d'une vraie activité : le code et les contenus appartiennent à la créatrice, pas à mon portfolio.
 
-### <img src="./icon-sakura.svg" width="20" align="center" alt=""> Lore d'Ordre déchu
+### <img src="./icon-sakura.svg" width="26" align="center" alt=""> Lore d'Ordre déchu
 La bible de l'univers de mon RPG : son histoire, ses personnages, son monde. Elle servira aussi de base à un futur roman de fantasy.
 > **Pourquoi privé ?** C'est de l'écriture en cours, que je garde pour moi avant de la publier.
 
 ---
 
-## <img src="./icon-stones.svg" width="28" align="center" alt=""> Stack
+## <img src="./icon-stones.svg" width="34" align="center" alt=""> Stack
 
 | Domaine | Outils |
 |---|---|
@@ -74,19 +74,19 @@ La bible de l'univers de mon RPG : son histoire, ses personnages, son monde. Ell
 
 ---
 
-## <img src="./icon-brush.svg" width="28" align="center" alt=""> À côté du code
+## <img src="./icon-brush.svg" width="34" align="center" alt=""> À côté du code
 
 Jeux vidéo et culture geek (fantasy, manga, rétro), CrossFit, et ma chaîne YouTube **[PétaleNoir](https://www.youtube.com/@Rosenoiresombre)**, où j'analyse jeux vidéo, mangas, films et livres sous un angle psychologique et émotionnel. Je l'écris, l'enregistre et la monte moi-même, et Hokkori est né de là.
 
 ---
 
-## <img src="./icon-sakura.svg" width="28" align="center" alt=""> In English
+## <img src="./icon-sakura.svg" width="34" align="center" alt=""> In English
 
 Full Stack TypeScript developer (React, NestJS, Prisma, Docker) based near Paris. After 9 years at SNCF (French national railways), I went through a series of trainings to become a developer, up to ALT Incubateur Tech, where I was trained as an Application Designer & Developer (Bachelor level). I build complete apps, from the database schema to the interface, with a focus on accessibility, security and user experience. Open to full-time roles, remote or hybrid.
 
 ---
 
-## <img src="./icon-bridge.svg" width="28" align="center" alt=""> Me retrouver
+## <img src="./icon-bridge.svg" width="34" align="center" alt=""> Me retrouver
 
 - [LinkedIn](https://www.linkedin.com/in/wesley-abdoul-ab2b36313)
 - [Portfolio](https://wesley971.github.io/Portfolio-Gold/)
