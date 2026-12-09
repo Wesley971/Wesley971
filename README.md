@@ -45,7 +45,7 @@ Mon RPG personnel en TypeScript, avec un univers et un lore que j'écris en para
 
 ### Autres projets
 - [My Bibs](https://github.com/Wesley971/My_Bibs) : appli mobile React Native / Expo de suivi des biberons (animations Reanimated, statistiques, export CSV)
-- [Portfolio-Gold](https://github.com/Wesley971/Portfolio-Gold) : mon portfolio en React / Vite avec GSAP et Lenis
+- [Portfolio](https://github.com/Wesley971/Portfolio) : mon portfolio noir et or en React / Vite, avec une fleur 3D en Three.js, GSAP et Lenis ([le voir en ligne](https://wesley971.github.io/Portfolio/))
 - [Cosmiclean](https://github.com/Wesley971/Cosmiclean) : site vitrine migré vers Next.js
 
 ---
@@ -95,7 +95,7 @@ Full Stack TypeScript developer (React, NestJS, Prisma, Docker) based near Paris
 ## <img src="./crest5-bridge.svg" width="34" align="center" alt=""> Me retrouver
 
 - [LinkedIn](https://www.linkedin.com/in/wesley-abdoul-ab2b36313)
-- [Portfolio](https://wesley971.github.io/Portfolio-Gold/)
+- [Portfolio](https://wesley971.github.io/Portfolio/)
 
 ---
 
