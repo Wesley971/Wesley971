@@ -10,7 +10,7 @@ Après 9 ans à la SNCF, j'ai fait le choix d'un vrai virage : j'ai enchaîné l
 
 Aujourd'hui je construis des applications complètes, du schéma de base de données jusqu'à l'interface. J'ai besoin de comprendre avant d'agir, alors je pose beaucoup de questions, et je considère qu'une appli n'est pas finie tant qu'elle n'est pas accessible, sécurisée et agréable à utiliser.
 
-Île-de-France · Ouvert aux opportunités en CDI (remote ou hybride)
+Île-de-France
 
 ---
 
@@ -88,7 +88,7 @@ Jeux vidéo et culture geek (fantasy, manga, rétro), CrossFit, et ma chaîne Yo
 
 ## <img src="./crest5-sakura.svg" width="34" align="center" alt=""> In English
 
-Full Stack TypeScript developer (React, NestJS, Prisma, Docker) based near Paris. After 9 years at SNCF (French national railways), I went through a series of trainings to become a developer, up to ALT Incubateur Tech, where I was trained as an Application Designer & Developer (Bachelor level). I build complete apps, from the database schema to the interface, with a focus on accessibility, security and user experience. Open to full-time roles, remote or hybrid.
+Full Stack TypeScript developer (React, NestJS, Prisma, Docker) based near Paris. After 9 years at SNCF (French national railways), I went through a series of trainings to become a developer, up to ALT Incubateur Tech, where I was trained as an Application Designer & Developer (Bachelor level). I build complete apps, from the database schema to the interface, with a focus on accessibility, security and user experience.
 
 ---
 
