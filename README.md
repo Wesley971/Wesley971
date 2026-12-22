@@ -21,7 +21,7 @@ Application de révision par répétition espacée, avec une IA qui évalue les 
 - Algorithme **FSRS** (ts-fsrs) pour planifier les révisions
 - IA **Gemini** centralisée : évaluation des réponses, génération de cartes, messages du tableau de bord
 - Auth JWT en cookie httpOnly, rate limiting, Helmet, audit d'accessibilité (WCAG, ARIA, navigation clavier)
-- Testée par de vrais utilisateurs, retours intégrés version après version (V0, V1, V2 en cours)
+- Testée par de vrais utilisateurs, retours intégrés version après version (en pause depuis octobre 2026)
 
 `NestJS` `Prisma` `MySQL` `React` `Vite` `TypeScript` `Tailwind v4`
 
@@ -59,7 +59,7 @@ Mon logiciel de montage vidéo, pensé pour ma chaîne YouTube. Il intègre un a
 > **Pourquoi privé ?** C'est un chantier en cours que j'utilise pour mes propres vidéos. Je l'ouvrirai quand il sera assez stable pour être montré.
 
 ### <img src="./crest5-sakura-sm.svg" width="26" align="center" alt=""> Kel'Empreinte
-Site vitrine d'une marque de bijoux faits main, déployé sur Netlify, avec des animations GSAP, accompagné d'un suivi de comptabilité et d'un catalogue des pièces.
+La [boutique en ligne](https://kelempreinte.fr/) d'une marque de bijoux faits main, ouverte en novembre 2026 : panier, paiement par carte ou PayPal, facture par e-mail, codes promo et espace de gestion protégé. En JavaScript sans framework, sur Cloudflare Pages.
 > **Pourquoi privé ?** C'est le projet d'une vraie activité : le code et les contenus appartiennent à la créatrice, pas à mon portfolio.
 
 ### <img src="./crest5-sakura-sm.svg" width="26" align="center" alt=""> Lore d'Ordre déchu
@@ -94,7 +94,7 @@ Full Stack TypeScript developer (React, NestJS, Prisma, Docker) based near Paris
 
 ## <img src="./crest5-bridge.svg" width="34" align="center" alt=""> Me retrouver
 
-- [LinkedIn](https://www.linkedin.com/in/wesley-abdoul-ab2b36313)
+- [LinkedIn](https://www.linkedin.com/in/wesley-abdoul/)
 - [Portfolio](https://wesley971.github.io/Portfolio/)
 
 ---
